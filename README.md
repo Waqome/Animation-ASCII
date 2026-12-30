@@ -1,2 +1,7 @@
 # Animation-ASCII
-akxmv
+Мини анимации ASCII в файле Python
+
+
+Автор - @akxmv 
+
+
